@@ -1,0 +1,70 @@
+{
+  "created": "2026-12-14T11:50:16",
+  "system": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 12
+  },
+  "parameters": {
+    "path": "data\\input\\part3\\images",
+    "image_size": 128,
+    "variants_per_image": 8,
+    "consumer_threads": 4,
+    "pool_workers": 12
+  },
+  "runs": {
+    "sequential": {
+      "seconds": 23.457,
+      "files_found": 401,
+      "files_loaded": 400,
+      "files_failed": 1,
+      "augmented_images": 3200,
+      "worker_pids": [],
+      "speedup": 1.0
+    },
+    "threads": {
+      "seconds": 22.129,
+      "files_found": 401,
+      "files_loaded": 400,
+      "files_failed": 1,
+      "augmented_images": 3200,
+      "worker_pids": [
+        27568
+      ],
+      "speedup": 1.06
+    },
+    "processes": {
+      "seconds": 15.15,
+      "files_found": 401,
+      "files_loaded": 400,
+      "files_failed": 1,
+      "augmented_images": 3200,
+      "worker_pids": [
+        2696,
+        12228,
+        15776,
+        18928,
+        21736,
+        22040,
+        22744,
+        24396,
+        25628,
+        26472,
+        26848,
+        27060
+      ],
+      "speedup": 1.55
+    }
+  },
+  "results_identical": true,
+  "clean_shutdown": true,
+  "output": {
+    "path": "data\\output\\augmented_dataset.npy",
+    "shape": [
+      3200,
+      128,
+      128,
+      3
+    ]
+  }
+}

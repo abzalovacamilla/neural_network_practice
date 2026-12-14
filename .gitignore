@@ -9,3 +9,4 @@ logs/*
 *.npy
 .vscode/
 .idea/
+data/input/part3/
